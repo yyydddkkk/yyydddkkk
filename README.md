@@ -1,5 +1,7 @@
 ### Hey, I'm jackyyy
 
+[![X @derekncim](https://img.shields.io/badge/X-@derekncim-000?style=flat&logo=x)](https://x.com/derekncim)
+
 I build AI agents and developer tools. Lately I've been working on nib, a lightweight coding agent for the terminal.
 
 #### Building
