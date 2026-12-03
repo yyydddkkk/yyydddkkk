@@ -2,11 +2,11 @@
 
 [![X @derekncim](https://img.shields.io/badge/X-@derekncim-000?style=flat&logo=x)](https://x.com/derekncim)
 
-I build AI agents and developer tools. Lately I've been working on nib, a lightweight coding agent for the terminal.
+I build AI agents and developer tools. Lately I've been working on nib-code, a lightweight coding agent for the terminal.
 
 #### Building
 
-- **[nib](https://github.com/yyydddkkk/nib-code)** [![GitHub stars](https://img.shields.io/github/stars/yyydddkkk/nib-code?style=flat&color=gold)](https://github.com/yyydddkkk/nib-code) — A terminal coding agent written in Zig, with persistent sessions in a single binary.
+- **[nib-code](https://github.com/yyydddkkk/nib-code)** [![GitHub stars](https://img.shields.io/github/stars/yyydddkkk/nib-code?style=flat&color=gold)](https://github.com/yyydddkkk/nib-code) — A terminal coding agent written in Zig, with persistent sessions in a single binary.
 
 #### Contributing to
 
